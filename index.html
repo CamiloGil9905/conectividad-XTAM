@@ -302,7 +302,7 @@ function select(d){
       (a.prio?'<span class="foco"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1z"/></svg>Foco comercial</span>':'')+
     '</div></div><div class="rbody"><div class="stack">'+
     layer('Acceso local','','',"acceso",a.acceso)+
-    layer('Backup principal','Principal',false,"backhaul",a.backhaul)+
+    layer('Backhaul principal','Principal',false,"backhaul",a.backhaul)+
     layer('Respaldo','Respaldo',true,"resp",a.resp)+
     layer('Redundancia y continuidad','','',"redun",a.redun)+
     '</div>';
@@ -311,7 +311,7 @@ function select(d){
   html+='<div class="baseline"><h4>Base común a toda implementación</h4><div class="chips">'+
     BASE.map(b=>'<span class="chip"><svg viewBox="0 0 24 24">'+b[1]+'</svg>'+b[0]+'</span>').join('')+'</div></div>';
   html+='<div class="disc"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>'+
-    'El backup definitivo se confirma con medición de cobertura en sitio. Esta recomendación parte de la categoría del municipio.</div>';
+    'El backhaul definitivo se confirma con medición de cobertura en sitio. Esta recomendación parte de la categoría del municipio.</div>';
   html+='</div></div>';
   resultEl.innerHTML=html;
 }
